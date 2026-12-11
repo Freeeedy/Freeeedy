@@ -31,4 +31,4 @@ All certificates are linked on my [LinkedIn](https://www.linkedin.com/in/franti%
 ### Find me elsewhere
 
 - [TryHackMe](https://tryhackme.com/p/Freeeedy)
-- [LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/franti%C5%A1ek-hadraba-980245382/))
+- [LinkedIn](https://www.linkedin.com/in/franti%C5%A1ek-hadraba-980245382/)
