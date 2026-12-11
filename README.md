@@ -24,9 +24,9 @@ All certificates are linked on my [LinkedIn](https://www.linkedin.com/in/franti%
 ### CTF & Competition Results
 
 - **THM Industrial Intrusion** — 289th/~5,900 teams (29.6.2025)
+- **Czech National Cybersecurity Competition, 2nd round** — 59th/237 solo (14.1.2026)
 - **Haxagon Battlefield** — 4th, Středočeský kraj solo (2026)
 - **Haxagon Skirmish Regional Finals** — 13th/40 solo (8.12.2026)
-- **Czech National Cybersecurity Competition, 2nd round** — 59th/237 solo (14.1.2026)
 
 ### Find me elsewhere
 
