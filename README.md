@@ -27,6 +27,7 @@ All certificates are linked on my [LinkedIn](https://www.linkedin.com/in/franti%
 - **Czech National Cybersecurity Competition, 2nd round** — 59th/237 solo (14.1.2026)
 - **Haxagon Battlefield** — 4th, Středočeský kraj solo (2026)
 - **Haxagon Skirmish Regional Finals** — 13th/40 solo (8.12.2026)
+- **niteCTF Human-only** — 37h/187 teams (13.12.2026)
 
 ### Find me elsewhere
 
